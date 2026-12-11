@@ -59,7 +59,7 @@ def generate_launch_description():
         return Node(package='algorithms', executable=executable, output='screen')
 
     return LaunchDescription([
-        node('task4A_perception.py'),
+        node('task4B_perception.py'),
         node('task4B_planning.py'),
         node('task4B_navigation.py'),
         TimerAction(period=ARM_START_DELAY_S, actions=[node('task4B_manipulation.py')]),
