@@ -49,7 +49,7 @@ SCRIPTS = [
     'scripts/task4b/task4B_perception.py',
     'scripts/task4b/task4B_navigation.py',
     'scripts/task4b/task4B_manipulation.py',
-    'scripts/task4b/task4A_perception.py',
+    
 ]
 
 setup(
